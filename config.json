@@ -1,5 +1,5 @@
 {
   "DebugMessage": "Welcome to all-new Karaoke in Sync neo!",
   "StagePromo_ShowStoreButtons": false,
-  "VideoSystem_UseYTHelper": false
+  "VideoSystem_UseYTHelper": true
 }
